@@ -1,11 +1,1 @@
-DEMO DATA
-
-{
-  [year]: {
-    [month]: {
-      1: 4,
-      2: 5,
-      3: 1
-    }
-  }
-}
+The full stack Next.js & Firebase mood tracking app!!
